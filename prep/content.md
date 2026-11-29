@@ -65,5 +65,18 @@ Topic: **Medical Practice**
 
 
 ## Part B: possible future technology
-* Idea
-  * Detail
+* Smart Broken Bone-Detection Contact Lenses 
+  * Special contact lenses that uses advanced sensors to detect signals that may indicate a bone fracture
+  * It's connected wirelessly to a medical scanning device that collects and processes the information from the sensors
+  * The lenses collect information from the patient's body while the doctor examines them
+  * Alerts the person wearing the lenses when a possible fracture is detected and sends information to the connected medical device for doctors to review where results are then displayed on the device
+  * Works alongside X-rays and other medical tools to provide additional information and helps doctors make more accurate diagnoses
+ 
+* Contamination Alert Gloves
+  * Surgical gloves that contain special sensors that detects possible contamination on the glove's surfac.
+  * On the end of the gloves, there are thin LED light strip that lights up in bright red when possible contamination is detected and sends wireless alerts to a nearby medical monitor to notify the surgical team
+  * Displays which glove has detected possible contamination on the medical monitor so the surgical team knows where the warning came from
+  * Helps reduce the risk of bacteria spreading during surgery as it monitors glove conditions throughout an operation (like detecting possible damage, small holes, or tears in the gloves)
+  * Helps surgical teams maintain a cleaner and safer operating environment as it improves patient safety by reducing the chances of surgical infections
+ 
+  
