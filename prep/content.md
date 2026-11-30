@@ -78,5 +78,10 @@ Topic: **Medical Practice**
   * Displays which glove has detected possible contamination on the medical monitor so the surgical team knows where the warning came from
   * Helps reduce the risk of bacteria spreading during surgery as it monitors glove conditions throughout an operation (like detecting possible damage, small holes, or tears in the gloves)
   * Helps surgical teams maintain a cleaner and safer operating environment as it improves patient safety by reducing the chances of surgical infections
- 
-  
+
+* Tear Analysis Scanner
+  * A small and portable medical device that is designed to collect and analyze a patient's tears
+  * It collects tear samples directly from the patient's eye using a light suction
+  * The sample of tears are sent to a testing area where special sensors analyze substances such as cortisol
+  * The results are used to estimate stress-related hormone levels and identifies possible changes in the body where        results are displayed on a computer
+  * This allows doctors to review the information when evaluating a patient's health
