@@ -81,7 +81,7 @@ Topic: **Medical Practice**
 
 * Tear Analysis Scanner
   * A small and portable medical device that is designed to collect and analyze a patient's tears
-  * It collects tear samples directly from the patient's eye using a light suction
+  * Tear samples are collected directly from the patient's eye using a light suction
   * The sample of tears are sent to a testing area where special sensors analyze substances such as cortisol
   * The results are used to estimate stress-related hormone levels and identifies possible changes in the body where        results are displayed on a computer
   * This allows doctors to review the information when evaluating a patient's health
