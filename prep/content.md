@@ -64,7 +64,7 @@ Topic: **Medical Practice**
 
 
 
-## Future Technology
+## Part B: Future Technology
 * Smart Broken Bone-Detection Contact Lenses 
   * Special contact lenses that uses advanced sensors to detect signals that may indicate a bone fracture
   * It's connected wirelessly to a medical scanning device that collects and processes the information from the sensors
