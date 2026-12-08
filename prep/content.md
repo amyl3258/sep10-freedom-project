@@ -5,6 +5,7 @@ Topic: **Medical Practice**
 * Medical Practice is a focus on examining patient's health, diagnosing illnesses, and providing treatments to avoid diseases. In modern society, doctors have come to use technology. 
 * Technology became an important part of medical practice, allowing doctors to perform their jobs more efficiently and has improved patient care.
 
+## Part A: existing technology
 ## Written information
 
    * Apps: [Praxisemr](https://www.praxisemr.com/) ,  [Symptomdx.](https://www.symptomdx.com/) , and [VisualDx](https://www.visualdx.com/)
