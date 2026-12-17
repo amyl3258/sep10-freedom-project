@@ -21,7 +21,7 @@ From my previous blogs, I developed 2 more skills throughout this stage which ar
 
 ## Next Steps
 
-The next step for this project is to plan the most promising solution for my topic about Medical Practice out of all the solutions that I brainstormed.
+I hope to plan the most promising solution for my topic from all the solutions I have brainstormed.
 
 [Previous](entry02.md) | [Next](entry04.md)
 
