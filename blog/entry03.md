@@ -10,13 +10,13 @@ At this time, I'm currently at the stage of brainstorming possible solutions for
 
 
 ## Skills
+From my previous blogs, I developed 2 more skills throughout this stage which are:
+
+#### Consideration
 
 
-#### 
 
-
-
-#### 
+#### Creativity
 
 
 ## Next Steps
