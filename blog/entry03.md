@@ -3,7 +3,11 @@
 
 ## Content
 
-After I researched software and hardware technologies that could be used in my concept of Medical Practice, my next task was to brainstorm future technologies that could benefit my topic in the future. For it to be an idea of my own, I went on Google to check if anyone else had thought of the same ideas as me, in which I couldn't find anyone. When I had my ideas, I thought about their descriptions and use in the concept...
+After I researched software and hardware technologies that could be used in my concept of Medical Practice, my next task was to brainstorm future technologies that could benefit my topic in the future. This was the hardest part for me as it had to be an idea of **my** own. There were already those who had thought of many different unique innovations that would help in the medical field. One technology in the making is a saliva sample testing lollipop, where the lollipop stick would test the saliva of the person consuming the candy. Every time I had thought of a new type of innovation, I would go on Google to see if anyone else had thought about the idea as well. This led me to finalize my ideas with 3 different technologies. Which were **_Smart Broken Bone-Detection Contact Lenses, Contamination Alert Gloves, and Tear Analysis Scanner_**.
+
+... My ideas of a Smart Broken Bone-Detection Contact Lenses was inspired off of a different technology which is [Smart Contact Lenses for Disease and Health monitoring](https://pmc.ncbi.nlm.nih.gov/articles/PMC10571045/).
+
+When I had my ideas, I thought about their descriptions and use in this concept...
 
 ## Engineering Design Process
 At this time, I'm currently at the stage of brainstorming possible solutions for my topic about Medical Practice. Throughout this stage, I thought about possible future technologies aside from the technologies that already exist today that could help in my topic surrounding Medical Practice. My next steps for EDP is to plan the most promising solution out of the solutions I have prepared and I hope to make one of my solutions a possible prototype. 
@@ -12,11 +16,11 @@ At this time, I'm currently at the stage of brainstorming possible solutions for
 ## Skills
 From my previous blogs, I developed 2 more skills throughout this stage which are:
 
-#### Consideration
-
-
-
 #### Creativity
+My innovations have to be creative and unique.
+
+#### Consideration
+In the section of the project where I had to brainstorm innovations, I had to make sure that they are not only creative, but also useful to those that the innovations are for. Already 
 
 
 ## Next Steps
