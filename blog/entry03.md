@@ -17,10 +17,10 @@ At this time, I'm currently at the stage of brainstorming possible solutions for
 From my previous blogs, I developed 2 more skills throughout this stage which are:
 
 #### Creativity
-In the section of the project where I had to brainstorm innovations, ...My innovations have to be creative and unique...
+While planning technologies that could be useful, this step of the stage of EDP allowed me to use my creativity to brainstorm unique innovations that could be used in the future.
 
 #### Consideration
-I had to make sure that my innovations are not only creative, but also useful to those that the technologies are for. 
+My innovations are not only creative, but also useful to those that the technologies are for... 
 
 
 ## Next Steps
