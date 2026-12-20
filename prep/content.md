@@ -5,7 +5,7 @@ Topic: **Medical Practice**
 * Medical Practice is a focus on examining patient's health, diagnosing illnesses, and providing treatments to avoid diseases. In modern society, doctors have come to use technology. 
 * Technology became an important part of medical practice, allowing doctors to perform their jobs more efficiently and has improved patient care.
 
-## Existing technology
+## Medical Technologies Used Today
 ## Written information
 
    * Apps: [Praxisemr](https://www.praxisemr.com/) ,  [Symptomdx.](https://www.symptomdx.com/) , and [VisualDx](https://www.visualdx.com/)
@@ -64,7 +64,7 @@ Topic: **Medical Practice**
 
 
 
-## Future Technology
+## Future Medical Innovations
 * Smart Broken Bone-Detection Contact Lenses 
   * Special contact lenses that uses advanced sensors to detect signals that may indicate a bone fracture
   * It's connected wirelessly to a medical scanning device that collects and processes the information from the sensors
