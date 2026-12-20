@@ -17,11 +17,10 @@ At this time, I'm currently at the stage of brainstorming possible solutions for
 From my previous blogs, I developed 2 more skills throughout this stage which are:
 
 #### Creativity
-While planning technologies that could be useful, this step of the stage of EDP allowed me to use my creativity to brainstorm unique innovations that could be used in the future.
+While planning technologies that could be useful, this step of the stage of EDP allowed me to use my creativity to brainstorm unique innovations that could be used in the future. At first, I found it difficult to do so as there were already many unique technologies out there. However, instead of copying existing innovations, I decided to use them as inspirations to develop ideas of my own. For instance, after I had researched about contact lenses that would detect diseases and monitor a person's health, it led me to develop my idea of Smart Broken Bone-Detection Contact Lenses which would use senors to detect signals that may indicate bone fractures.
 
 #### Consideration
-My innovations are not only creative, but also useful to those that the technologies are for... 
-
+My innovations are not only creative, but also useful to those that the technologies would benefit. As I brainstormed my ideas, I had to consider the needs of both the patients and medical professionals, especially as I wanted my ideas to provide useful information and improve safety. In each innovation, problems people in the medical field may face and how technology would be able to address these problems had to be thought out carefully. For example, while planning the Tear Analysis Scanner, instead of requiring a blood sample, the device would collect tears using a gentle suction and analyze them for substances like cortisol. This would provide doctors with additional information when evaluating a patient's health. Consideration encouraged me to think about who would benefit from each technology and how it could contribute to improving medical care.
 
 ## Next Steps
 
